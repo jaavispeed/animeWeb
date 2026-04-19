@@ -1,0 +1,31 @@
+<div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-12 p-8">
+  <div class="w-48 shrink-0">
+    @if (cargando()) {
+      <span class="loading loading-spinner loading-lg"></span>
+    } @else {
+      <img [src]="gokuCharacter()?.image" class="w-full h-auto" alt="Goku" />
+    }
+  </div>
+
+  <div class="space-y-6">
+    <h1 class="text-4xl font-extrabold tracking-tight text-gray-900">
+      ¡Hola! Qué bueno verte por aquí 👋
+    </h1>
+
+    <p class="text-lg text-gray-600 leading-relaxed">
+      Este es mi espacio para practicar el <strong>consumo de APIs REST</strong> de anime. Mi
+      objetivo es aplicar <strong>buenas prácticas</strong> y una
+      <strong>arquitectura sólida</strong> en Angular, mientras exploro el potencial de los
+      <strong>agentes de IA</strong> como Antigravity para optimizar mi desarrollo.
+    </p>
+
+    <div class="pt-4">
+      <button
+        routerLink=""
+        class="bg-primary text-white px-8 py-3 rounded-md font-bold hover:opacity-90 transition shadow-lg"
+      >
+        ¡Echemos un vistazo!
+      </button>
+    </div>
+  </div>
+</div>

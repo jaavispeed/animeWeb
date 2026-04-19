@@ -3,6 +3,16 @@
 # Compiled output
 /dist
 /tmp
+
+# Angular build outputs
+/dist
+/out-tsc
+/.angular/cache
+
+# Vitest
+/coverage
+
+# IDEs and editors
 /out-tsc
 /bazel-out
 
@@ -11,12 +21,24 @@
 npm-debug.log
 yarn-error.log
 
+# VS Code
+
 # IDEs and editors
 .idea/
 .project
 .classpath
 .c9/
 *.launch
+
+# Miscellaneous
+__screenshots__/
+.sass-cache/
+/connect.lock
+/libpeerconnection.log
+testem.log
+/typings
+
+# System files
 .settings/
 *.sublime-workspace
 
